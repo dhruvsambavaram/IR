@@ -1,0 +1,14 @@
+[project]
+name = "ir"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "elasticsearch>=9.4.1",
+    "openai>=2.43.0",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.9.0",
+    "sentence-transformers>=5.5.1",
+    "tqdm>=4.68.2",
+]
